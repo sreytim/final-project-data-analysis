@@ -1,0 +1,9 @@
+# Versions the notebook was last run with (Python 3.13)
+pandas>=2.2
+numpy>=2.1
+matplotlib>=3.10
+seaborn>=0.13
+scipy>=1.15
+statsmodels>=0.14
+scikit-learn>=1.6
+jupyter
