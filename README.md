@@ -2,7 +2,13 @@
 
 INF-604 Data Analysis — Final Project
 
-Team members: Tak Sreytim, Chhay Chanboromey
+## Team Members & Contributions
+
+| Member Name | Assigned Scope | Specific Contributions |
+| :--- | :--- | :--- |
+| **Chhay Chanboromey** | **Part A:** Data Understanding & Preprocessing<br>**Part C:** Regression Modeling | • Audited column types and data quality across 72,612 records, handled missing values and logical `clicks > impressions` anomalies, and engineered `log_clicks` and temporal features.<br>• Built leakage-free preprocessing pipelines with group-aware train/test splitting (`campaign_item_id`) and trained/tuned baseline and regression models. |
+| **Tak Sreytim** | **Part B:** Exploratory Data Analysis<br>**Part C:** Evaluation & Error Analysis | • Conducted univariate and bivariate distributions, compared business KPIs across ad services, channels, and markets, and executed correlation and statistical hypothesis tests.<br>• Evaluated regression models on `log_clicks` using RMSE, conducted residual/error analysis, and interpreted feature importance. |
+| **Joint Contribution** | **Project Setup & Part D:** Conclusions | • Formulated the five research questions, synthesized answers from the analysis and models, wrote business recommendations, limitations, and future work, and compiled the final report. |
 
 ## Overview
 
@@ -17,6 +23,12 @@ The project answers five questions:
 3. Does the weekend change engagement?
 4. Which factors are most strongly related to the number of clicks?
 5. How accurately can clicks be predicted, and what drives the prediction?
+
+## Key Highlights
+
+* **Data Reliability:** The raw dataset contains structural missingness (100% empty reach columns), redundant currency fields, and rare logical anomalies (`clicks > impressions`), all resolved prior to analysis without data leakage.
+* **Platform & Engagement Patterns:** Ad services and channels exhibit significant differences in click-through rate (CTR) and cost efficiency, while delivery volume (`impressions` and `media_cost_usd`) serves as the primary driver of click volume.
+* **Predictive Modeling:** Modeling `log_clicks` with group-aware splitting (`campaign_item_id`) prevents campaign-level data leakage, with tree-based ensemble models outperforming linear and mean baselines on test RMSE.
 
 ## Repository structure
 
@@ -50,4 +62,4 @@ seeds are fixed, so the results are reproducible.
 
 ## Dataset
 
-Marketing Campaign Dataset, Kaggle (`rahulchavan99/marketing-campaign-dataset`).
+[Marketing Campaign Dataset](https://www.kaggle.com/datasets/rahulchavan99/marketing-campaign-dataset) on Kaggle (`rahulchavan99/marketing-campaign-dataset`).
